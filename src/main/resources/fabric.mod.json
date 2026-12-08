@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "gamestore",
+  "version": "1.1.0",
+  "name": "Game Store",
+  "description": "Download mods, shaders and resource packs from Modrinth inside the game.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.gamestore.GameStoreMod"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "26.2", "java": ">=25", "fabric-api": "*" }
+}
